@@ -46,23 +46,4 @@ npm install
 npm run dev
 ```
 
-## 🌍 Deployment Guide
 
-### Deploying the Backend (Render)
-1. Push your code to a GitHub repository.
-2. Go to [Render](https://render.com) and create a new **Web Service**.
-3. Connect your GitHub repository and select the `backend` folder as the Root Directory.
-4. Set Build Command: `npm install`
-5. Set Start Command: `node server.js`
-6. Add your Environment Variables (`MONGODB_URI`, `JWT_SECRET`).
-7. Click Deploy!
-
-### Deploying the Frontend (Vercel)
-1. Go to [Vercel](https://vercel.com) and import your GitHub repository.
-2. Set the Framework Preset to **Vite**.
-3. Set the Root Directory to `frontend`.
-4. In the `App.jsx` and `AuthContext.jsx` files, change all `http://localhost:5000` URLs to your new Render Backend URL before deploying!
-5. Click Deploy!
-
-## 🎓 Why this is Startup-Level
-This project demonstrates modern full-stack decoupling, secure JWT authentication, state management via Context API, and integration of complex Browser APIs (MediaRecorder for video, SpeechRecognition for voice). It is a perfect showcase for final year projects and technical interviews.
